@@ -1,5 +1,9 @@
 # The Rego in JavaScript desk: a round's entry
 
+[![make.fun](https://make.fun/badge/desk-spec-rego-20261218.svg)](https://make.fun/bounty/desk-spec-rego-20261218)
+![rank](https://make.fun/badge/desk-spec-rego-20261218/zheng019988-gif/tianzicang/rank.svg)
+![reward](https://make.fun/badge/desk-spec-rego-20261218/zheng019988-gif/tianzicang/reward.svg)
+
 This is the whole entry for a round of the spec-rego build on make.fun: one file, `DESK.json`, naming the campaign the
 entry joins, beside this README and its `LICENSE`. The entry carries no work. Your points come from the leaves of the
 design the campaign's desk credits to you while the round is open, each one a submission the desk checked on the
